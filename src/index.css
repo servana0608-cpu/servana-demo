@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Optional: keep a tiny sensible base so the app looks clean */
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
